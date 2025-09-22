@@ -1,0 +1,83 @@
+token,category,regex,weight
+harmattan,wind_dir,\bharmattan\b,1.0
+west wind,wind_dir,\b(west\s*wind|wind\s*from\s*the\s*west)\b,1.0
+east wind,wind_dir,\b(east\s*wind|wind\s*from\s*the\s*east)\b,1.0
+south wind,wind_dir,\b(south\s*wind|wind\s*from\s*the\s*south)\b,1.0
+north wind,wind_dir,\b(north\s*wind|wind\s*from\s*the\s*north)\b,1.0
+southwest wind,wind_dir,\b(south[-\s]*west(erly)?\s*wind|wind\s*from\s*the\s*south[-\s]*west|southwesterly)\b,1.15
+wind shift to southwest,wind_dir,\b(wind\s*shift(s|ed)?\s*to\s*the\s*south[-\s]*west)\b,1.15
+strong wind,wind_strength,\b(strong\s*wind|gust|gusty|high\s*winds?)\b,1.0
+calm wind,wind_strength,\b(calm\s*wind|still\s*air)\b,1.0
+light breeze,wind_strength,\b(light\s*breeze|gentle\s*breeze)\b,1.0
+cool breeze,wind_strength,\b(cool\s*breeze|cooling\s*breeze)\b,1.05
+sea breeze,wind_marine,\b(sea\s*breeze|onshore\s*breeze|wind\s*from\s*the\s*sea|from\s*the\s*atlantic)\b,1.15
+land breeze,wind_marine,\b(land\s*breeze|offshore\s*breeze|wind\s*from\s*the\s*land)\b,0.9
+overcast,cloud_type,\bovercast\b,1.0
+dark cloud,cloud_type,\b(dark\s*clouds?|black\s*clouds?)\b,1.0
+thick cloud,cloud_type,\b(thick\s*clouds?)\b,1.0
+low cloud,cloud_height,\b(low\s*clouds?)\b,1.0
+high cloud,cloud_height,\b(high\s*clouds?)\b,1.0
+storm cloud,cloud_type,\b(storm\s*clouds?|nimbus|cumulonimbus)\b,1.2
+anvil cloud,cloud_type,\b(anvil\s*clouds?|towering\s*cumul(us|i)|towering\s*clouds?)\b,1.25
+stratus,cloud_type,\bstratus\b,1.0
+cumulus,cloud_type,\bcumulus\b,1.0
+altocumulus,cloud_type,\baltocumulus\b,1.0
+cirrus,cloud_type,\bcirrus\b,0.8
+thunder,storm_signs,\bthunder\b,1.3
+lightning,storm_signs,\blightning|thunderbolt\b,1.3
+distinct rumble,storm_signs,\b(distant\s*thunder|rumbl(es|ing))\b,1.4
+rain smell,storm_signs,\b(petrichor|smell\s*of\s*rain)\b,1.1
+earth smell,storm_signs,\b(earth(y)?\s*smell)\b,1.15
+drizzle,rain_intensity,\bdrizzle|light\s*rain\b,0.8
+heavy rain,rain_intensity,\bheavy\s*rain|downpour|torrential\b,1.3
+moderate rain,rain_intensity,\bmoderate\s*rain\b,1.0
+no rain,rain_intensity,\b(no\s*rain|dry\s*sky)\b,0.7
+moon visible,moon,\bmoon\s*visible\b,0.9
+full moon,moon_phase,\bfull\s*moon\b,0.9
+new moon,moon_phase,\bnew\s*moon\b,0.9
+half moon,moon_phase,\bhalf\s*moon|quarter\s*moon\b,0.9
+crescent,moon_phase,\bcrescent\b,0.9
+bright stars,stars,\b(bright\s*stars|many\s*stars|clear\s*stars)\b,0.8
+no stars,stars,\b(no\s*stars|stars\s*hidden)\b,1.0
+hot night,heat,\b(hot\s*night|very\s*hot)\b,1.0
+humid,humidity,\b(humid|sticky\s*air)\b,1.0
+very humid,humidity,\b(very\s*humid|humidity\s*high)\b,1.1
+dry air,humidity,\b(dry\s*air)\b,0.9
+fog,visibility,\bfog|mist|haze\b,1.0
+misty morning,visibility,\b(misty\s*morning|morning\s*mist)\b,1.05
+dew,dew,\bdew\b,0.9
+ant movement,animal,\b(ants?\s*(moving|nesting)|ant\s*movement)\b,1.0
+termite flight,animal,\b(termite\s*(flight|swarm)|alates)\b,1.1
+frogs croaking,animal,\b(frogs?\s*(croak|sing))\b,1.1
+birds low,animal,\b(birds?\s*(flying\s*low|low\s*flying))\b,1.0
+dragonflies low,animal,\b(dragonflies?\s*(flying\s*low|low))\b,1.05
+birds seeking shelter,animal,\b(birds?\s*(seek|seeking)\s*shelter)\b,1.05
+weaver birds low,animal,\b(weaver\s*birds?\s*(low|flying\s*low))\b,1.05
+frogs out,animal,\b(frogs?\s*out|many\s*frogs)\b,1.05
+swallows,animal,\bswallows?\b,1.0
+crickets loud,animal,\b(crickets?\s*loud)\b,0.9
+butterflies hiding,animal,\b(butterflies?\s*(hide|hiding))\b,0.9
+flowering trees,plant,\b(flowering\s*trees?|flowers?\s*opening)\b,0.9
+baobab,plant,\bbaobab\b,0.9
+neem,plant,\bneem\b,0.9
+sheanut,plant,\b(shea\s*nut|sheanut)\b,0.9
+mango flowering,plant,\b(mango\s*flower(ing)?)\b,0.95
+cocoa flowering,plant,\b(cocoa\s*flower(ing)?)\b,0.95
+maize tassel,plant,\b(maize\s*tassel(ing)?|corn\s*tassel(ing)?)\b,0.95
+cloud moving west,cloud_motion,\b(clouds?\s*moving\s*west)\b,1.0
+cloud moving east,cloud_motion,\b(clouds?\s*moving\s*east)\b,1.0
+darkening west,cloud_motion,\b(darken(ing)?\s*(in\s*the\s*)?west|sky\s*dark\s*to\s*the\s*west)\b,1.2
+clouds from south,cloud_motion,\b(clouds?\s*from\s*the\s*south)\b,1.1
+clouds from east,cloud_motion,\b(clouds?\s*from\s*the\s*east)\b,0.95
+rainbow,atmos_sign,\brainbow\b,0.8
+sun halo,atmos_sign,\b(sun\s*halo|ring\s*around\s*sun)\b,1.0
+moon halo,atmos_sign,\b(moon\s*halo|ring\s*around\s*moon)\b,1.05
+morning red sky,atmos_sign,\b(morning\s*red\s*sky|red\s*sunrise)\b,1.0
+evening red sky,atmos_sign,\b(evening\s*red\s*sky|red\s*sunset)\b,0.9
+pressure drop,pressure,\b(pressure\s*drop|low\s*pressure)\b,1.1
+pressure rise,pressure,\b(high\s*pressure|pressure\s*rising)\b,0.8
+clear sky,dry_signs,\b(clear\s*sky|no\s*clouds?)\b,0.7
+dust haze,dry_signs,\b(dust(y)?\s*haze|harmattan\s*haze|dust\s*in\s*the\s*air)\b,0.7
+bright sun,dry_signs,\b(bright\s*sun|hot\s*sun|scorching\s*sun)\b,0.75
+only high clouds,dry_signs,\b(only\s*high\s*clouds?)\b,0.85
+morning drizzle,rain_intensity,\b(morning\s*drizzle)\b,0.85
